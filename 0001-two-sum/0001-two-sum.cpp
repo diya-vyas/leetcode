@@ -1,17 +1,16 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> hash;
-        vector<int> result;
-        for (int i = 0; i < nums.size(); i++) {
-            int numberToFind = target - nums[i];
-            if (hash.find(numberToFind) != hash.end()) {  
-                result.push_back(hash[numberToFind]);
-                result.push_back(i);                      
-                return result;
+        int n = nums.size();
+        unordered_map<int, int> prevMap;
+
+        for (int i = 0; i < n; i++) {
+            int diff = target - nums[i];
+            if (prevMap.find(diff) != prevMap.end()) {
+                return {prevMap[diff], i};
             }
-            hash[nums[i]] = i;
+            prevMap.insert({nums[i], i});
         }
-    return result;
+        return {};
     }
 };
