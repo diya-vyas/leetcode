@@ -35,6 +35,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0200-number-of-islands](https://github.com/diya-vyas/leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/diya-vyas/leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/diya-vyas/leetcode/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/diya-vyas/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/diya-vyas/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/diya-vyas/leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/diya-vyas/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -234,6 +235,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/diya-vyas/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/diya-vyas/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/diya-vyas/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Indexed Tree
