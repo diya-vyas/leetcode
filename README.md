@@ -218,6 +218,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/diya-vyas/leetcode/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/diya-vyas/leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/diya-vyas/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/diya-vyas/leetcode/tree/master/0242-valid-anagram) |
@@ -285,6 +286,14 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/diya-vyas/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
 📈 Progress
 
