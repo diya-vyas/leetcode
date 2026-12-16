@@ -29,6 +29,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/diya-vyas/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/diya-vyas/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/diya-vyas/leetcode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/diya-vyas/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/diya-vyas/leetcode/tree/master/0169-majority-element) |
@@ -113,6 +114,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0013-roman-to-integer](https://github.com/diya-vyas/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/diya-vyas/leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/diya-vyas/leetcode/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/diya-vyas/leetcode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/diya-vyas/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/diya-vyas/leetcode/tree/master/0268-missing-number) |
@@ -290,6 +292,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
