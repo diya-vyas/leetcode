@@ -23,6 +23,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0073-set-matrix-zeroes](https://github.com/diya-vyas/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/diya-vyas/leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/diya-vyas/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/diya-vyas/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/diya-vyas/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -295,6 +296,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
@@ -310,8 +312,13 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/diya-vyas/leetcode/tree/master/0853-car-fleet) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
 📈 Progress
 
