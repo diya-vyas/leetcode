@@ -49,6 +49,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0540-single-element-in-a-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/diya-vyas/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/diya-vyas/leetcode/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/diya-vyas/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/diya-vyas/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-squares-of-a-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/1019-squares-of-a-sorted-array) |
@@ -294,6 +295,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -302,6 +304,10 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
 📈 Progress
 
