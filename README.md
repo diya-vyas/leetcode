@@ -17,6 +17,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/diya-vyas/leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/diya-vyas/leetcode/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/diya-vyas/leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/diya-vyas/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/diya-vyas/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/diya-vyas/leetcode/tree/master/0053-maximum-subarray) |
@@ -89,6 +90,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0015-3sum](https://github.com/diya-vyas/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/diya-vyas/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/diya-vyas/leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/diya-vyas/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/diya-vyas/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/diya-vyas/leetcode/tree/master/0125-valid-palindrome) |
@@ -133,6 +135,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/diya-vyas/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/diya-vyas/leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/diya-vyas/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/diya-vyas/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -302,6 +305,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/diya-vyas/leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/diya-vyas/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/diya-vyas/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
@@ -318,6 +322,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/diya-vyas/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/diya-vyas/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/diya-vyas/leetcode/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/diya-vyas/leetcode/tree/master/0853-car-fleet) |
