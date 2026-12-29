@@ -88,6 +88,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0424-longest-repeating-character-replacement](https://github.com/diya-vyas/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/diya-vyas/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/diya-vyas/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/diya-vyas/leetcode/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/diya-vyas/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/diya-vyas/leetcode/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
@@ -107,6 +108,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0189-rotate-array](https://github.com/diya-vyas/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/diya-vyas/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/diya-vyas/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0567-permutation-in-string](https://github.com/diya-vyas/leetcode/tree/master/0567-permutation-in-string) |
 | [0908-middle-of-the-linked-list](https://github.com/diya-vyas/leetcode/tree/master/0908-middle-of-the-linked-list) |
 | [1019-squares-of-a-sorted-array](https://github.com/diya-vyas/leetcode/tree/master/1019-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/diya-vyas/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -268,6 +270,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0242-valid-anagram](https://github.com/diya-vyas/leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/diya-vyas/leetcode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/diya-vyas/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/diya-vyas/leetcode/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/diya-vyas/leetcode/tree/master/0981-time-based-key-value-store) |
 ## Quicksort
 |  |
@@ -388,6 +391,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/diya-vyas/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/diya-vyas/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/diya-vyas/leetcode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
 📈 Progress
 
