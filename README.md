@@ -76,6 +76,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0073-set-matrix-zeroes](https://github.com/diya-vyas/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/diya-vyas/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/diya-vyas/leetcode/tree/master/0138-copy-list-with-random-pointer) |
+| [0146-lru-cache](https://github.com/diya-vyas/leetcode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/diya-vyas/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/diya-vyas/leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/diya-vyas/leetcode/tree/master/0229-majority-element-ii) |
@@ -157,6 +158,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 | [0021-merge-two-sorted-lists](https://github.com/diya-vyas/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0138-copy-list-with-random-pointer](https://github.com/diya-vyas/leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/diya-vyas/leetcode/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/diya-vyas/leetcode/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/diya-vyas/leetcode/tree/master/0206-reverse-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/diya-vyas/leetcode/tree/master/0908-middle-of-the-linked-list) |
 ## Recursion
@@ -335,6 +337,7 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/diya-vyas/leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/diya-vyas/leetcode/tree/master/0155-min-stack) |
 ## Monotonic Stack
 |  |
@@ -355,6 +358,10 @@ This repository contains my solutions to LeetCode problems that I solve as part 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/diya-vyas/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/diya-vyas/leetcode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
 📈 Progress
 
